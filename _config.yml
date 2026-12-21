@@ -18,16 +18,13 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Emily Bolger, PhD
-email: bolgerem@uchicago.edu
+title: Eleanor Carr
+email: carrele1@msu.edu
 description: #>- # this means to ignore newlines until "baseurl:"
-  Data Science Preceptor,
-  Data Science Institute
-  University of Chicago
+  Ph.D. Candidate, Michigan State University
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://egbolger.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: egbolger
-github_username:  egbolger06
+url: "https://escarr.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+github_username:  ecarr6771
 
 # Build settings
 # theme: minima
